@@ -1,5 +1,5 @@
 
-## Machine Learning Chatbot (AI Chatbot)
+## Machine Learning Chatbot
 
 This type learns patterns from lots of language data, not just exact words. It understands the *meaning* behind different phrasings.
 
